@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PC-Programm / PC program – Phone-Connect AW</title>
+  <!-- Vorlage: pc/pakete/seite/index.html im Projekt Phone-Connect AW, ausgefuellt von
+       pc/scripts/pakete_bauen.sh (@-Platzhalter). Nicht hier von Hand aendern. -->
+  <link rel="icon" href="phone-connect-aw.png">
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px; margin: 0 auto; padding: 24px 18px 64px;
+      line-height: 1.6; color: #1a1a1a; background: #fafafa;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e6e6e6; background: #121212; }
+      a { color: #7c8fd9; }
+      pre, code { background: #ffffff14; }
+      .knopf { background: #2b3a78; }
+    }
+    header { display: flex; align-items: center; gap: 14px; }
+    header img { width: 56px; height: 56px; }
+    h1 { font-size: 1.6rem; margin: 0; }
+    h2 { font-size: 1.2rem; margin-top: 32px; border-bottom: 1px solid #8884; padding-bottom: 4px; }
+    h3 { font-size: 1.02rem; margin: 22px 0 4px; }
+    .stand { color: #8a8a8a; font-size: 0.9rem; margin: 2px 0 0; }
+    .lang { margin: 8px 0 20px; }
+    pre { background: #0000000d; padding: 10px 12px; border-radius: 6px; overflow-x: auto;
+          font-size: 0.86rem; line-height: 1.45; white-space: pre; }
+    code { background: #0000000d; padding: 1px 4px; border-radius: 4px; font-size: 0.9em; }
+    pre code { background: none; padding: 0; }
+    .knopf { display: inline-block; background: #3f51b5; color: #fff !important; text-decoration: none;
+             padding: 7px 14px; border-radius: 6px; margin: 4px 0; }
+    .klein { font-size: 0.9rem; color: #777; }
+    ul { padding-left: 20px; }
+    hr { margin: 48px 0; border: none; border-top: 1px solid #8886; }
+  </style>
+</head>
+<body>
+  <p class="lang"><a href="#de">Deutsch</a> · <a href="#en">English</a></p>
+
+  <section id="de" lang="de">
+  <header>
+    <img src="phone-connect-aw.png" alt="">
+    <div>
+      <h1>Phone-Connect AW – PC-Programm</h1>
+      <p class="stand">Version 1.22.0 · kostenlos</p>
+    </div>
+  </header>
+
+  <p>
+    Das PC-Programm zur Android-App Phone-Connect AW: gemeinsame Zwischenablage, SMS
+    am PC lesen und beantworten, Bestätigungscodes gleich in der Zwischenablage, Dateien in beide Richtungen – direkt, Ende-zu-Ende verschlüsselt,
+    ohne Server im Internet. Am Handy braucht es die App aus
+    <a href="https://play.google.com/store/apps/details?id=at.aw.handypc">Google Play</a>.
+  </p>
+
+  <h2>Windows</h2>
+  <p><a class="knopf" href="https://apps.microsoft.com/detail/9MVSP449NZVF">Im Microsoft Store holen</a></p>
+
+  <h2>Linux</h2>
+  <p>
+    Das Programm kommt als Paket und bringt seine Update-Quelle mit: Neue Versionen kommen dann
+    mit den normalen System-Updates. Bluetooth, der Eintrag „Mit Phone-Connect AW senden“ im
+    Rechtsklick der Dateien-App (Nautilus, Nemo, Dolphin, Caja) und der Start mit der Anmeldung
+    sind gleich eingerichtet.
+  </p>
+
+  <h3>Ubuntu, Zorin OS, Linux Mint, Debian, Pop!_OS, Kubuntu</h3>
+  <p><a class="knopf" href="../linux/phone-connect-aw/deb/pool/main/phone-connect-aw_1.22.0_amd64.deb">.deb herunterladen</a></p>
+  <p>Doppelklick auf die Datei öffnet die Software-Verwaltung. Oder im Terminal:</p>
+  <pre><code>sudo apt install ./Downloads/phone-connect-aw_1.22.0_amd64.deb</code></pre>
+
+  <h3>Fedora</h3>
+  <p><a class="knopf" href="../linux/phone-connect-aw/rpm/phone-connect-aw-1.22.0-1.x86_64.rpm">.rpm herunterladen</a></p>
+  <pre><code>sudo dnf install https://andreaswurzer110-hub.github.io/apps/linux/phone-connect-aw/rpm/phone-connect-aw-1.22.0-1.x86_64.rpm</code></pre>
+  <p class="klein">Beim ersten Update fragt dnf einmal, ob es dem Schlüssel „AW Apps Paketquelle“
+    vertrauen soll (Fingerabdruck unten). Für das Symbol in der Leiste braucht GNOME unter Fedora
+    die Erweiterung „AppIndicator and KStatusNotifierItem Support“.</p>
+
+  <h3>Arch Linux, Manjaro, EndeavourOS, CachyOS</h3>
+  <pre><code>curl -fsSL https://andreaswurzer110-hub.github.io/apps/linux/aw-apps-paketquelle.asc | sudo pacman-key --add -
+sudo pacman-key --lsign-key 43DD50BA84A6DA9E3F770A18B241CDB41F62EE7C
+printf '\n[phone-connect-aw]\nServer = https://andreaswurzer110-hub.github.io/apps/linux/phone-connect-aw/arch\n' | sudo tee -a /etc/pacman.conf
+sudo pacman -Sy phone-connect-aw</code></pre>
+
+  <h3>Hinweise</h3>
+  <ul>
+    <li>Der Rechtsklick-Eintrag erscheint nach dem nächsten Anmelden. In Nautilus braucht er
+      <code>python3-nautilus</code> (Fedora: <code>nautilus-python</code>, Arch:
+      <code>python-nautilus</code>), unter Ubuntu und Zorin wird das mitinstalliert.</li>
+    <li>Wer bisher den Snap hatte: Paket installieren, einmal starten – die Kopplung mit den
+      Handys wird übernommen. Danach den Snap entfernen:
+      <code>sudo snap remove phone-connect-aw</code></li>
+    <li>Als Snap gibt es das Programm weiterhin:
+      <code>sudo snap install phone-connect-aw --edge</code>, danach einmal
+      <code>sh /snap/phone-connect-aw/current/einrichten.sh</code> für Bluetooth und den Rechtsklick.</li>
+    <li>Schlüssel der Paketquelle: <a href="../linux/aw-apps-paketquelle.asc">aw-apps-paketquelle.asc</a>,
+      Fingerabdruck <code>43DD 50BA 84A6 DA9E 3F77 0A18 B241 CDB4 1F62 EE7C</code></li>
+  </ul>
+
+  <p class="klein">
+    Entwickelt von Andreas Wurzer mit Claude Code; Code und Texte sind teilweise KI-generiert und
+    vom Entwickler geprüft. Kontakt: <a href="mailto:andi-w-apps@tuta.com">andi-w-apps@tuta.com</a> ·
+    <a href="https://andreaswurzer110-hub.github.io/handypc-privacy/">Datenschutz</a>
+  </p>
+  </section>
+
+  <hr>
+
+  <section id="en" lang="en">
+  <header>
+    <img src="phone-connect-aw.png" alt="">
+    <div>
+      <h1>Phone-Connect AW – PC program</h1>
+      <p class="stand">Version 1.22.0 · free</p>
+    </div>
+  </header>
+
+  <p>
+    The PC program for the Android app Phone-Connect AW: shared clipboard, read and answer
+    SMS on the PC, confirmation codes right in the clipboard, files in both directions – directly, end-to-end encrypted, without a server
+    on the internet. On the phone you need the app from
+    <a href="https://play.google.com/store/apps/details?id=at.aw.handypc">Google Play</a>.
+  </p>
+
+  <h2>Windows</h2>
+  <p><a class="knopf" href="https://apps.microsoft.com/detail/9MVSP449NZVF">Get it from the Microsoft Store</a></p>
+
+  <h2>Linux</h2>
+  <p>
+    The program comes as a package that brings its own update source: new versions arrive with
+    the normal system updates. Bluetooth, "Send with Phone-Connect AW" in the right-click menu of
+    the file manager (Nautilus, Nemo, Dolphin, Caja) and starting with the login are set up right away.
+  </p>
+
+  <h3>Ubuntu, Zorin OS, Linux Mint, Debian, Pop!_OS, Kubuntu</h3>
+  <p><a class="knopf" href="../linux/phone-connect-aw/deb/pool/main/phone-connect-aw_1.22.0_amd64.deb">Download .deb</a></p>
+  <p>Double-click the file to open it in the software manager. Or in a terminal:</p>
+  <pre><code>sudo apt install ./Downloads/phone-connect-aw_1.22.0_amd64.deb</code></pre>
+
+  <h3>Fedora</h3>
+  <p><a class="knopf" href="../linux/phone-connect-aw/rpm/phone-connect-aw-1.22.0-1.x86_64.rpm">Download .rpm</a></p>
+  <pre><code>sudo dnf install https://andreaswurzer110-hub.github.io/apps/linux/phone-connect-aw/rpm/phone-connect-aw-1.22.0-1.x86_64.rpm</code></pre>
+  <p class="klein">On the first update dnf asks once whether to trust the key "AW Apps Paketquelle"
+    (fingerprint below). For the tray icon, GNOME on Fedora needs the extension
+    "AppIndicator and KStatusNotifierItem Support".</p>
+
+  <h3>Arch Linux, Manjaro, EndeavourOS, CachyOS</h3>
+  <pre><code>curl -fsSL https://andreaswurzer110-hub.github.io/apps/linux/aw-apps-paketquelle.asc | sudo pacman-key --add -
+sudo pacman-key --lsign-key 43DD50BA84A6DA9E3F770A18B241CDB41F62EE7C
+printf '\n[phone-connect-aw]\nServer = https://andreaswurzer110-hub.github.io/apps/linux/phone-connect-aw/arch\n' | sudo tee -a /etc/pacman.conf
+sudo pacman -Sy phone-connect-aw</code></pre>
+
+  <h3>Notes</h3>
+  <ul>
+    <li>The right-click entry appears after the next login. In Nautilus it needs
+      <code>python3-nautilus</code> (Fedora: <code>nautilus-python</code>, Arch:
+      <code>python-nautilus</code>); on Ubuntu and Zorin it is installed along.</li>
+    <li>Coming from the Snap: install the package and start it once – the pairing with your
+      phones is taken over. Then remove the Snap: <code>sudo snap remove phone-connect-aw</code></li>
+    <li>The Snap is still available: <code>sudo snap install phone-connect-aw --edge</code>, then once
+      <code>sh /snap/phone-connect-aw/current/einrichten.sh</code> for Bluetooth and the right-click entry.</li>
+    <li>Key of the package source: <a href="../linux/aw-apps-paketquelle.asc">aw-apps-paketquelle.asc</a>,
+      fingerprint <code>43DD 50BA 84A6 DA9E 3F77 0A18 B241 CDB4 1F62 EE7C</code></li>
+  </ul>
+
+  <p class="klein">
+    Developed by Andreas Wurzer with Claude Code; code and texts are partly AI-generated and
+    reviewed by the developer. Contact: <a href="mailto:andi-w-apps@tuta.com">andi-w-apps@tuta.com</a> ·
+    <a href="https://andreaswurzer110-hub.github.io/handypc-privacy/">Privacy</a>
+  </p>
+  </section>
+
+  <script>
+    // Nicht-Deutschsprachige landen gleich beim englischen Teil.
+    if (!location.hash && !/^de\b/i.test(navigator.language || "")) location.hash = "#en";
+  </script>
+</body>
+</html>

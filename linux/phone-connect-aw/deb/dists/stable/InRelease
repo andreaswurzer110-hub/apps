@@ -1,0 +1,39 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Tue, 22 Dec 2026 19:58:58 +0000
+Description: Phone-Connect AW
+Label: Phone-Connect AW
+Origin: AW Apps
+Suite: stable
+MD5Sum:
+ 43a6c7573a7133b94f5e478530c110cb             1051 main/binary-amd64/Packages
+ faabe7cbaced6c0b73aca23afae1689a              684 main/binary-amd64/Packages.gz
+SHA1:
+ 792179ee36cedc8a811198838ec4228eb20f50c1             1051 main/binary-amd64/Packages
+ e2972da36f193c9d13a82e19aac3e1200a2006f1              684 main/binary-amd64/Packages.gz
+SHA256:
+ 2d77b30af1f76eb7615897b7184f80eddbd12d8510241d5572eee159167b884e             1051 main/binary-amd64/Packages
+ 214d6a1e9bfc55ceabd51194ffe72ee45d36898be5cfe08d60c9c587d53cc752              684 main/binary-amd64/Packages.gz
+SHA512:
+ a5bc7e2d36ec95bca4b8edd149a84b0df985e502318996196414d6b9903ed58cbf79ac926f5b94432c20051a1a80d37da4dd8a1bf6b2549e416eee400989ad00             1051 main/binary-amd64/Packages
+ f5547d9fcf7c04d359ed332dee3957e774d4e5052914992c70b2ed9a4d79848310039b0cd3d21401f9bdeee91222921ae28b6f9e3329ff98ec4039a8c0922b87              684 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEQ91QuoSm2p4/dwoYskHNtB9i7nwFAmsq1oIACgkQskHNtB9i
+7nzPaA/+OBnqyTkZO5s9InP0REvfW53AbgP/G8a+dngOFrmAp6c+qBVa7l3x14Kg
+bTQABxpE271W7tt8wEJui6m342i45RhH6acCqwxyqlHyWuGXhaRzmhcqh5T6fbNR
+sW22tLXX2QjMhkf7b1pBsjYyD1X+nTmAEUNddphlCv/7sQhNb4BymHbi6FvNMEfx
+AYdTdNVKRnZqzap7eAnKF1E+7EUNCrT1PWR3XiKgf3N/PBIIifpVC46bJsZwk8cX
+5mErR28Bkr2Ee06G9NttbPMz/+whq/7S/znCMS5pWZd5Ptvwq/T+Ow8zCSlZjslX
+zSBERdBXfhsTtX4DDbXP96can4EakMqEIXlg8NHWV+sUG/AtpLAXG1tgz2o5cecX
+vsaU5X3KqTDOWnvuITLCQmnmNy/I6EHjpFhn7hw+9RPlBBB2v667avQk/2uJE3o2
+FPZxG4CffnPINm5G5j0N5MQdXzSIafh0txQWPMgtbCkD3obcAeqF8/mG9CK/Fn6i
+GJyCurULmr1L2e+Asc9L9SRrRPw5UdAusIwK2TQxVNlUIt6Nw0hTPlTs43s+vqlL
+quVrgTCbSWvs0rcQ/dlq7rrLOc2fmgYu1/P5H53dzvMQtGdm8s5w9ck8BDu4fYAA
+Yz6yfM2M9gIxssv5eb4isiWFMHNtJ7+K5yGYi0bWBqW6dR+6G9Y=
+=6YDq
+-----END PGP SIGNATURE-----
