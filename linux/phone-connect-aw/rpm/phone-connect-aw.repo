@@ -1,0 +1,8 @@
+# Phone-Connect AW - Update-Quelle, kommt mit dem Paket (andreaswurzer110-hub.github.io/apps).
+[phone-connect-aw]
+name=Phone-Connect AW
+baseurl=https://andreaswurzer110-hub.github.io/apps/linux/phone-connect-aw/rpm
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-phone-connect-aw
+metadata_expire=6h

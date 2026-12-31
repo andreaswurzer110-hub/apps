@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 16:46:35 +0000
+Description: Phone-Connect AW
+Label: Phone-Connect AW
+Origin: AW Apps
+Suite: stable
+MD5Sum:
+ 50934af390754c7ee648096c34c4f657             1051 main/binary-amd64/Packages
+ adbac7d3c1f694932d71ccf984f2d936              684 main/binary-amd64/Packages.gz
+SHA1:
+ 66a98e322ee94b3ddc7e44c8a87e64ca0f1dff51             1051 main/binary-amd64/Packages
+ 3d7231520f5e6859e76049d053225d914821d05d              684 main/binary-amd64/Packages.gz
+SHA256:
+ 59f74bdeea0e22184d71dc971980c86d1faaf927cf98f27efcc957efe9b3d7f9             1051 main/binary-amd64/Packages
+ 0bcea780c303a5181063b90aa2effa436e547d999d748fe5fc8b5061b30e4ca0              684 main/binary-amd64/Packages.gz
+SHA512:
+ 37a68f9605a0721ffb81fd3d587e6583e2361b135b57f82456ec7ff95822eac4bd05f0d2e751f4c869e26e12414aab8d5350e0c9fa9ea10b9e24f4cc06564278             1051 main/binary-amd64/Packages
+ 66e6658cd36332f1742ecd1699d08f01fbf71d37cc4ff6ee100d36cde8ff43a28fc72dae38c1af6d97be8e626679565f644013332e482e8692279c30e18e12df              684 main/binary-amd64/Packages.gz
